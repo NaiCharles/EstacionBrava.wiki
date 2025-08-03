@@ -1,0 +1,1 @@
+El negocio carecia de un sistema eficiente para gestionar sus ventas, lo que pudo resultar en un manejo manual ineficiente. Este programa fue creado para crear una solucion eficiente y automatizada que gestione productos, clientes y la cuenta final para su venta que sea sencilla.
