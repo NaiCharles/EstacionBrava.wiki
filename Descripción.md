@@ -1,1 +1,1 @@
-Welcome to the EstacionBrava wiki!
+El sistema generado es de gestión para un negocio de comida que permite administrar productos y clientes. Esta aplicación es un software de escritorio basado en Java que no requiere un servidor web, ya que se ejecuta localmente desde un archivo JAR.
