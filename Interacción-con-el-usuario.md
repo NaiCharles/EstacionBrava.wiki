@@ -1,0 +1,1 @@
+La aplicación está diseñada para ejecutarse en la consola. A medida que la ejecutes, verás opciones para gestionar productos, clientes y ventas. El sistema guiará al usuario paso a paso a través de las opciones disponibles.
