@@ -1,0 +1,1 @@
+Una aplicacion en Java que permite realizar las siguientes funcionalidades: Gestión de clientes: Agregar, modificar y eliminar clientes de la base de datos. Gestión de ventas: Registra las ventas y mantiene un historial.
