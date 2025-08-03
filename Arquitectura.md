@@ -1,0 +1,1 @@
+La arquitectura de la aplicación está basada en Java y se organiza de la siguiente manera:
